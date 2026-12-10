@@ -1,0 +1,17 @@
+1796917727.153  3360  3360 D Gaten   : Trigger accepted (+0 ms since the trigger)
+1796917727.153  3360  3360 D Gaten   : Starting the ordered capture pipeline (fromShade=false, +1 ms since the trigger)
+1796917727.205  3360  3360 D Gaten   : performCapture called (+52 ms since the trigger)
+1796917727.205  3360  3360 D Gaten   : takeScreenshot requested (+53 ms since the trigger)
+1796917727.268  3360  3695 D Gaten   : Screenshot delivered (+115 ms since the trigger)
+1796917727.306  3360  5627 D Gaten   : Early screen scan submitted (+154 ms since the trigger)
+1796917727.329  3360  3360 D Gaten   : Overlay window added for a 1080x2400 capture (+177 ms since the trigger)
+1796917727.393  3360  3360 D Gaten   : Mapping: bitmap 1080x2400, view 1080x2400, origin (0, 0), scale 1.0x1.0
+1796917727.484  3360  3360 D Gaten   : Frozen frame on screen (+331 ms since the trigger)
+1796917727.562  3360  3360 D Gaten   : Awaiting capture's early screen scan
+1796917727.585  3360  3717 D Gaten   : Media pause ran 100 ms after it was requested
+1796917727.611  3360  3717 D Gaten   : No notification access - nothing playing, so no media key event
+1796917728.275  3360  5627 D Gaten   : Early screen scan ready in 969 ms
+1796917728.282  3360  3360 D Gaten   : Screen scan ready in 719 ms (28 lines)
+1796917728.347  3360  5627 D Gaten   : prefetch finished (28 lines)
+1796917733.722  3360  3717 D Gaten   : Media resume: nothing was paused by this cycle
+1796917733.766  3360  3360 D Gaten   : Overlay window removed (resumed=true)

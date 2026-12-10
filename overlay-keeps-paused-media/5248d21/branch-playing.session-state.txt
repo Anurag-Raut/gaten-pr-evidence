@@ -1,0 +1,5 @@
+# media session of Chrome, polled every 0.3 s; only changes of state or speed are listed
+1796917668.824 up=1204710.96 PLAYING pos=330769 speed=1.0 updated=1204702699
+1796917673.466 up=1204715.61 PAUSED pos=343413 speed=0.0 updated=1204715343
+1796917679.378 up=1204721.52 PLAYING pos=343407 speed=0.0 updated=1204721192
+1796917679.826 up=1204721.98 PLAYING pos=343407 speed=1.0 updated=1204721191

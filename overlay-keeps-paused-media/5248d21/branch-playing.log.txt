@@ -1,0 +1,19 @@
+1796917672.566  3360  3360 D Gaten   : Trigger accepted (+0 ms since the trigger)
+1796917672.567  3360  3360 D Gaten   : Starting the ordered capture pipeline (fromShade=false, +1 ms since the trigger)
+1796917672.630  3360  3360 D Gaten   : performCapture called (+65 ms since the trigger)
+1796917672.635  3360  3360 D Gaten   : takeScreenshot requested (+70 ms since the trigger)
+1796917672.673  3360  3695 D Gaten   : Screenshot delivered (+108 ms since the trigger)
+1796917672.722  3360  3699 D Gaten   : Early screen scan submitted (+157 ms since the trigger)
+1796917672.807  3360  3360 D Gaten   : Overlay window added for a 1080x2400 capture (+241 ms since the trigger)
+1796917672.887  3360  3360 D Gaten   : Mapping: bitmap 1080x2400, view 1080x2400, origin (0, 0), scale 1.0x1.0
+1796917673.055  3360  3360 D Gaten   : Frozen frame on screen (+489 ms since the trigger)
+1796917673.148  3360  3360 D Gaten   : Awaiting capture's early screen scan
+1796917673.156  3360  3717 D Gaten   : Media pause ran 100 ms after it was requested
+1796917673.163  3360  3717 D Gaten   : Media sessions seen: com.android.chrome
+1796917673.205  3360  3717 D Gaten   : Media pause dispatched to com.android.chrome (was STATE_PLAYING)
+1796917673.250  3360  3717 D Gaten   : Media pause done: paused 1 of 1 session(s), musicActive=true
+1796917674.464  3360  3699 D Gaten   : Early screen scan ready in 1742 ms
+1796917674.468  3360  3360 D Gaten   : Screen scan ready in 1319 ms (26 lines)
+1796917674.589  3360  3866 D Gaten   : prefetch finished (26 lines)
+1796917679.070  3360  3717 D Gaten   : Media resume: played back com.android.chrome (was STATE_PLAYING)
+1796917679.127  3360  3360 D Gaten   : Overlay window removed (resumed=true)
