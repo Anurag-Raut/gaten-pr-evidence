@@ -1,0 +1,11 @@
+# branch-playing
+## logcat (tag Gaten, media lines)
+12-10 20:35:49.650 D/Gaten   : Media pause ran 100 ms after it was requested
+12-10 20:35:49.653 D/Gaten   : No notification access - pausing with a media key event instead
+12-10 20:35:56.421 D/Gaten   : Media resume: sending a media play key event
+## media session and audio stream state (uptime seconds)
+1202188.36 start | state=PLAYING(3), position=178812 | started_streams=1
+1202190.71 before trigger | state=PLAYING(3), position=178812 | started_streams=1
+1202195.17 overlay up | state=PAUSED(2), position=201996 | started_streams=1
+1202203.64 5 s after close | state=PLAYING(3), position=202301 | started_streams=1
+1202208.27 end | state=PLAYING(3), position=202301 | started_streams=1
